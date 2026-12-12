@@ -9,6 +9,12 @@
 
 ---
 
+## 演示
+
+> 截图来自 [api.luoy.live](https://api.luoy.live) 在线体验。**注：网站上挂的名字是 `luoy-n1-flash-lite-pro`，即本项目这个模型**，体验时注意区分命名。
+
+![在线对话演示：打招呼与「讲一下什么是爱情」，思考 + 回复，67.9 tok/s](assets/demo-chat.png)
+
 ## 三个特点
 
 ### 1. 小
