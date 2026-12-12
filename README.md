@@ -68,12 +68,24 @@
 
 ## 快速开始
 
-### 下载
-到本仓库 **Releases** 页下载 `luoy-n1-flash-lite-128m-Q8_0.gguf`（147 MB），或直接：
+### 下载：三个版本，按需选
+
+| 文件 | 大小 | 适合 | 实测速度 |
+|---|---|---|---|
+| `luoy-n1-flash-lite-128m-Q4_K_M.gguf` | **87 MB** | 手机、低配、想省内存 —— **推荐** | 89.5 tok/s |
+| `luoy-n1-flash-lite-128m-Q8_0.gguf` | 147 MB | 质量与体积平衡 | 69.4 tok/s |
+| `luoy-n1-flash-lite-128m-F16.gguf` | 265 MB | 原版精度，做二次量化 / 微调 | — |
+
+速度是 4 核 CPU、`-t 2` 下的解码速度。
 
 ```bash
+# 推荐：Q4_K_M，87MB
 curl -L -o luoy-128m.gguf \
-  https://github.com/wbsLuoyang/luoy-n1-flash-lite-128m/releases/latest/download/luoy-n1-flash-lite-128m-Q8_0.gguf
+  https://github.com/wbsLuoyang/luoy-n1-flash-lite-128m/releases/latest/download/luoy-n1-flash-lite-128m-Q4_K_M.gguf
+
+# 或者质量更好的 Q8_0，147MB
+# curl -L -o luoy-128m.gguf \
+#   https://github.com/wbsLuoyang/luoy-n1-flash-lite-128m/releases/latest/download/luoy-n1-flash-lite-128m-Q8_0.gguf
 ```
 
 ### llama.cpp（命令行）
