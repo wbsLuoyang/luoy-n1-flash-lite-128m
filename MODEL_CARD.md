@@ -5,7 +5,7 @@
 | 字段 | 值 |
 |---|---|
 | 模型名 | `luoy-n1-flash-lite-128m` |
-| 版本 | v1（GGUF `luoy-n1-flash-lite-128m-qwen3-Q8_0.gguf`） |
+| 版本 | v1（GGUF `luoy-n1-flash-lite-128m-Q8_0.gguf`） |
 | 架构 | Qwen3 式 decoder-only（MiniMind 实现），RMSNorm + GQA + SwiGLU + RoPE(1e6) |
 | 参数量 | ≈ 138.3 M（tie_word_embeddings） |
 | 层数 / hidden / FFN | 10 / 1024 / 3264 |
