@@ -59,11 +59,11 @@
 ## 快速开始
 
 ### 下载
-到本仓库 **Releases** 页下载 `luoy-n1-flash-lite-128m-qwen3-Q8_0.gguf`（147 MB），或直接：
+到本仓库 **Releases** 页下载 `luoy-n1-flash-lite-128m-Q8_0.gguf`（147 MB），或直接：
 
 ```bash
 curl -L -o luoy-128m.gguf \
-  https://github.com/wbsLuoyang/luoy-n1-flash-lite-128m/releases/latest/download/luoy-n1-flash-lite-128m-qwen3-Q8_0.gguf
+  https://github.com/wbsLuoyang/luoy-n1-flash-lite-128m/releases/latest/download/luoy-n1-flash-lite-128m-Q8_0.gguf
 ```
 
 ### llama.cpp（命令行）
