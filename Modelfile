@@ -1,9 +1,9 @@
 # Ollama Modelfile for Luoy-N1-Flash-Lite 128M
-# 用法: 先把 luoy-n1-flash-lite-128m-qwen3-Q8_0.gguf 放到本目录，然后
+# 用法: 先把 luoy-n1-flash-lite-128m-Q8_0.gguf 放到本目录，然后
 #   ollama create luoy-128m -f Modelfile
 #   ollama run luoy-128m "用一句话介绍你自己"
 
-FROM ./luoy-n1-flash-lite-128m-qwen3-Q8_0.gguf
+FROM ./luoy-n1-flash-lite-128m-Q8_0.gguf
 
 TEMPLATE """<|im_start|>system
 {{ if .System }}{{ .System }}{{ else }}你是 luoy，一个口语化、爱聊天的小助手。{{ end }}<|im_end|>
